@@ -181,10 +181,10 @@ On first start the program replaces the placeholder passwords with real hashes.
 
 | Username | Role | Password |
 |---|---|---|
-| `admin` | Administrator | `Admin@123` |
-| `reception1` | Receptionist | `Recept@123` |
-| `accountant1` | Accountant | `Account@123` |
-| `manager1` | Manager | `Manager@123` |
+| `boss` | Administrator | `Em123456` |
+| `user` | Receptionist | `Em123456` |
+| `user2` | Accountant | `Em123456` |
+| `user3` | Manager | `Em123456` |
 
 > **These are for testing only. Change every password (User Management, Reset Password) before real use.**
 
